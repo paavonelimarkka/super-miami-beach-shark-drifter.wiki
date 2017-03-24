@@ -2,6 +2,7 @@
 
 ## ASAP
 - Mobile controls
+- Mobile build & testing
 - Mobile friendly terrain
 
 ## Then..
